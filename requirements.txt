@@ -1,0 +1,7 @@
+# Runtime dependencies
+pyserial>=3.5
+PySide6>=6.5
+matplotlib>=3.7
+
+# Building the standalone .exe additionally needs:
+#   pip install pyinstaller

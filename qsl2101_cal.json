@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "Model": "QSL-2101",
+    "Source": "two-point field calibration supplied by the user, 2026-11-26",
+    "Points": "0.19 V at dark background; 2.0 V at ~1800 umol/m2/s",
+    "Note": "PROVISIONAL - not the factory calibration. Replace with the *2R! dump (Calibration tab > Read from sensor) when available.",
+    "Assumes": "linear response; supported by full scale landing at ~4800 umol/m2/s"
+  },
+  "channels": [
+    {
+      "label": "PAR",
+      "offset": 0.19,
+      "scale": 0.001005556,
+      "immersion": 1.0,
+      "units": "umol/m2/s"
+    }
+  ],
+  "created_utc": "2026-11-26T01:40:02.857289+00:00"
+}
