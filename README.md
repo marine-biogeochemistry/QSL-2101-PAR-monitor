@@ -115,6 +115,3 @@ build_exe.bat              # single-file PAR_monitor.exe in dist\
 build_exe.bat dir          # folder build, starts faster
 build_exe.bat console      # keep a console window for tracebacks
 ```
-
-`dist/` and `build/` are deliberately excluded from version control. Attach the
-built executable to a GitHub Release rather than committing it.
