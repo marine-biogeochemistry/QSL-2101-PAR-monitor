@@ -2,13 +2,15 @@
 rem ---------------------------------------------------------------------------
 rem Build PAR_monitor.exe from PAR_monitor_gui.py + qsl2101.py
 rem
-rem Run this from the Anaconda Prompt with the marine_env environment active:
-rem     conda activate marine_env
-rem     build_exe.bat
+rem Run this from a command prompt that has your Python environment active,
+rem for example:
+rem     conda activate your-env            (Anaconda / Miniconda Prompt)
+rem     .venv\Scripts\activate             (venv)
+rem or any prompt where "python" already starts the interpreter you want.
 rem
-rem Options:
-rem     build_exe.bat dir       folder build instead of one file (starts faster)
-rem     build_exe.bat console   keep a console window to see error messages
+rem The build uses whichever python is first on PATH - the version and path
+rem are printed below, so check them before going further. The .exe is tied
+rem to that interpreter's Python version and architecture.
 rem ---------------------------------------------------------------------------
 setlocal
 cd /d "%~dp0"
